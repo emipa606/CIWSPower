@@ -5,4 +5,6 @@
   <CIWS_WindTurbine.label>低风阻风力发电机</CIWS_WindTurbine.label>
   <!-- EN: 经过流体力学的再设计，让风力发电机本身的风阻大大降低，基本可以忽略。 -->
   <CIWS_WindTurbine.description>经过流体力学的再设计，让风力发电机本身的风阻大大降低，基本可以忽略。</CIWS_WindTurbine.description>
+  <!-- EN: Low drag wind generator -->
+  <!-- EN: After the redesign of the fluid mechanics, the wind resistance of the wind turbine is greatly reduced, and it can be ignored. -->
 </LanguageData>

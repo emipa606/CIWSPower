@@ -3,8 +3,8 @@
   <ThingDef ParentName="BuildingBase">
     <defName>CIWS_WindTurbine</defName>
     <thingClass>Building</thingClass>
-    <label>低风阻风力发电机</label>
-    <description>经过流体力学的再设计，让风力发电机本身的风阻大大降低，基本可以忽略。</description>
+    <label>Low drag wind generator</label>
+    <description>After the redesign of the fluid mechanics, the wind resistance of the wind turbine is greatly reduced, and it can be ignored.</description>
     <graphicData>
       <texPath>Things/Building/Power/WindTurbine/WindTurbineBody</texPath>
       <graphicClass>Graphic_Multi</graphicClass>

@@ -5,4 +5,6 @@
   <CIWS_CyclicEnergy.label>近防系统-回收能源</CIWS_CyclicEnergy.label>
   <!-- EN: 回收游离的能源，解锁超大型火力发电机。 -->
   <CIWS_CyclicEnergy.description>回收游离的能源，解锁超大型火力发电机。</CIWS_CyclicEnergy.description>
+  <!-- EN: CIWS - Recycling Energy -->
+  <!-- EN: Reclaim free energy and unlock the improved type of large thermal power generator. -->
 </LanguageData>

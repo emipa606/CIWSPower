@@ -30,4 +30,16 @@
   <!-- EN: 用更多的木头燃烧发电,能耗降低20%，需要手动添加燃料。 -->
   <!-- EN: 超大型木材发电机 -->
   <!-- EN: 超大型火力发电机，大幅度降低能源消耗。 -->
+  <!-- EN: Large Fuel Generator -->
+  <!-- EN: Generates power by burning more fuel, reducing energy consumption by 20%. Fuel must be added manually. -->
+  <!-- EN: Mega Fuel Generator -->
+  <!-- EN: A massive fuel generator that significantly reduces energy consumption. -->
+  <!-- EN: graphene battery -->
+  <!-- EN: Graphene battery, due to the extremely thin graphene material, has very limited cation mobility. The battery made by this technology has higher charging efficiency, faster speed and larger capacity. -->
+  <!-- EN: nuclear fusion power station -->
+  <!-- EN: The controllable stable nuclear fusion device can output power safely and steadily. -->
+  <!-- EN: large power generator -->
+  <!-- EN: With more wood burning to generate electricity, energy consumption is reduced by 20%, and fuel must be added manually. -->
+  <!-- EN: Gigantic Wood Generator -->
+  <!-- EN: A massive thermal power generator that significantly reduces energy consumption. -->
 </LanguageData>

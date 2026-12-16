@@ -2,7 +2,7 @@
 <Defs>
   <ThingDef ParentName="BuildingBase">
     <defName>FueledGeneratorL</defName>
-    <label>大型木材发电机</label>
+    <label>large power generator</label>
     <thingClass>Building</thingClass>
     <graphicData>
       <texPath>Things/Building/Power/WoodFiredGenerator</texPath>
@@ -22,7 +22,7 @@
       <Flammability>1.0</Flammability>
     </statBases>
     <tickerType>Normal</tickerType>
-    <description>用更多的木头燃烧发电,能耗降低20%，需要手动添加燃料。</description>
+    <description>With more wood burning to generate electricity, energy consumption is reduced by 20%, and fuel must be added manually.</description>
     <size>(3,3)</size>
     <costList>
       <Steel>100</Steel>
@@ -64,7 +64,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>ChemfuelFueledGeneratorL</defName>
-    <label>大型燃料发电机</label>
+    <label>Large Fuel Generator</label>
     <thingClass>Building</thingClass>
     <graphicData>
       <texPath>Things/Building/Power/ChemfuelPoweredGenerator</texPath>
@@ -84,7 +84,7 @@
       <Flammability>1.0</Flammability>
     </statBases>
     <tickerType>Normal</tickerType>
-    <description>用更多的燃料燃烧发电,能耗降低20%，需要手动添加燃料。</description>
+    <description>Generates power by burning more fuel, reducing energy consumption by 20%. Fuel must be added manually.</description>
     <size>(3,3)</size>
     <costList>
       <Steel>100</Steel>
@@ -126,7 +126,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>FueledGeneratorXL</defName>
-    <label>超大型木材发电机</label>
+    <label>Gigantic Wood Generator</label>
     <thingClass>Building</thingClass>
     <graphicData>
       <texPath>Things/Building/Power/WoodFiredGenerator</texPath>
@@ -146,7 +146,7 @@
       <Flammability>1.0</Flammability>
     </statBases>
     <tickerType>Normal</tickerType>
-    <description>超大型火力发电机，大幅度降低能源消耗。</description>
+    <description>A massive thermal power generator that significantly reduces energy consumption.</description>
     <size>(4,4)</size>
     <costList>
       <Steel>150</Steel>
@@ -188,7 +188,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>ChemfuelFueledGeneratorXL</defName>
-    <label>超大型燃料发电机</label>
+    <label>Mega Fuel Generator</label>
     <thingClass>Building</thingClass>
     <graphicData>
       <texPath>Things/Building/Power/ChemfuelPoweredGenerator</texPath>
@@ -208,7 +208,7 @@
       <Flammability>1.0</Flammability>
     </statBases>
     <tickerType>Normal</tickerType>
-    <description>超大型燃料发电机，大幅度降低能源消耗。</description>
+    <description>A massive fuel generator that significantly reduces energy consumption.</description>
     <size>(4,4)</size>
     <costList>
       <Steel>150</Steel>
@@ -250,7 +250,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>FueledGeneratorHai</defName>
-    <label>核聚变发电站</label>
+    <label>nuclear fusion power station</label>
     <thingClass>Building</thingClass>
     <graphicData>
       <texPath>Things/Building/Power/FueledGeneratorHai</texPath>
@@ -277,7 +277,7 @@
       <Flammability>1.0</Flammability>
     </statBases>
     <tickerType>Normal</tickerType>
-    <description>可控稳定核聚变装置，可以安全稳定的输出电力。</description>
+    <description>The controllable stable nuclear fusion device can output power safely and steadily.</description>
     <size>(10,6)</size>
     <costList>
       <Steel>1200</Steel>
@@ -323,7 +323,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>Dianchi</defName>
-    <label>石墨烯电池</label>
+    <label>graphene battery</label>
     <thingClass>Building_Battery</thingClass>
     <graphicData>
       <texPath>Things/Building/Power/Dianchi</texPath>
@@ -354,7 +354,7 @@
       <Flammability>0.5</Flammability>
       <Beauty>10</Beauty>
     </statBases>
-    <description>石墨烯电池，由于石墨烯材料极薄，阳离子移动限制极小，所制作的蓄电池充电效率更高，速度更快，容量更大。</description>
+    <description>Graphene battery, due to the extremely thin graphene material, has very limited cation mobility. The battery made by this technology has higher charging efficiency, faster speed and larger capacity.</description>
     <size>(1,2)</size>
     <costList>
       <Shimoxi>100</Shimoxi>
